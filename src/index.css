@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap');
+
+@theme {
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --color-navy-dark: #0F172A;
+  --color-emerald-accent: #10B981;
+  --color-slate-gray: #64748B;
+  --color-soft-bg: #F8FAFC;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #F8FAFC;
+  color: #0F172A;
+}
+
+/* Bold Typography Theme Styles */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Inter', sans-serif;
+  color: #0F172A !important;
+  letter-spacing: -0.035em !important;
+}
+
+/* Main huge display hero heading style matches Bold Typography theme */
+.display-title {
+  font-size: clamp(3rem, 7vw, 4.5rem) !important;
+  font-weight: 800 !important;
+  line-height: 0.95 !important;
+  letter-spacing: -0.05em !important;
+}
+
+/* Card Elements & Transitions Overhaul */
+div.bg-white, .card-premium {
+  border-radius: 12px !important;
+  box-shadow: rgba(15, 23, 42, 0.05) 0px 4px 12px !important;
+}
+
+/* Interactive transitions for all links, buttons, and dashboard checkboxes */
+a, button, input[type="checkbox"], select, .sidebar-item, .nav-link, .goal-item, div.bg-white, .card-premium {
+  transition: all 0.3s ease-in-out !important;
+}
+
+/* Sidebar Custom Theme (White Minimal & Emerald highlight) */
+aside {
+  background-color: #FFFFFF !important;
+  border-right: 1px solid #E2E8F0 !important;
+}
+
+aside span.text-white {
+  color: #0F172A !important;
+}
+
+/* Sidebar Item standard */
+.sidebar-item {
+  color: #64748B !important;
+  font-weight: 500 !important;
+  transition: all 0.2s ease !important;
+  border-radius: 8px !important;
+}
+
+/* Hover sidebar item */
+aside nav button:hover {
+  background-color: #F8FAFC !important;
+  color: #0F172A !important;
+}
+
+/* Active navigation tab */
+.active-nav-tab {
+  background-color: rgba(16, 185, 129, 0.08) !important;
+  color: #10B981 !important;
+  font-weight: 700 !important;
+}
+
+/* Custom indicator boxes styling */
+.border-dashed {
+  border-color: #E2E8F0 !important;
+  border-width: 2px !important;
+}
+
+.border-dashed:hover {
+  border-color: rgba(16, 185, 129, 0.3) !important;
+}
+
+/* Shimmer updates */
+.shimmer::after {
+  background-image: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.3) 20%,
+    rgba(255, 255, 255, 0.5) 60%,
+    rgba(255, 255, 255, 0) 100%
+  ) !important;
+}

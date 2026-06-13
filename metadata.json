@@ -1,0 +1,6 @@
+{
+  "name": "Career Compass",
+  "description": "An AI-powered career counseling and execution engine that helps navigate your career from vision to business execution with Career Compass.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
